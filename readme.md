@@ -73,4 +73,17 @@ You can also run the provided example script:
 python example.py
 ```
 
+## 4. Citation
+
+If you use this library in your work, please cite our paper:
+
+```
+@inproceedings{xiang2025privacy,
+  title={Privacy Audit as Bits Transmission:(Im) possibilities for Audit by One Run},
+  author={Xiang, Zihang and Wang, Tianhao and Wang, Di},
+  booktitle={USENIX Security},
+  year={2025}
+}
+```
+
 
