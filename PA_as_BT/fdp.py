@@ -155,7 +155,9 @@ class GDP(fdp):
         log_right = log_cdf(-eps_ / mu - mu / 2) + eps_
 
         # print(f'eps: {eps}, log_left: {log_left}, log_right: {log_right}')
-        computed_delta = np.exp(np.expm1(log_left - log_right) + log_right)
+        computed_delta = np.exp(
+            log_right + np.log(np.expm1(log_left - log_right))
+        )
         return computed_delta
     
     def eps_from_delta(self, delta):

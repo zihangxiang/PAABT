@@ -48,7 +48,7 @@ def eps_from_error(*, p, e_bar,n, gamma, delta, fdp):
         gamma = gamma,
         e_bar = e_bar
     )
-
+    print(f'found p_min_e: {p_min_e} at n: {n}, e_bar: {e_bar}, p: {p}, gamma: {gamma}')
     mi_ub = mi_ub_from_e_confi(p_min_e, p)
 
     eps_lb = eps_from_mi_ub(
